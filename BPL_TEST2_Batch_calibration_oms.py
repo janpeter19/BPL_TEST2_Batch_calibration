@@ -111,9 +111,6 @@ parCheck.append("parValue['V_start'] > 0")
 parCheck.append("parValue['VX_start'] >= 0")
 parCheck.append("parValue['VS_start'] >= 0")
 
-# Create list of diagrams to be plotted by simu()
-diagrams = []
-
 # Create an empty list of diagrams to be plotted by simu()
 diagrams = []
 
