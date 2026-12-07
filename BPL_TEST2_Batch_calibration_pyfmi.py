@@ -5,6 +5,8 @@
 # 2026-09-14 - Move definition of stateValue to the fmu_explore_pyfmi module ver 1.2.0
 # 2026-09-18 - Decrease the framework to what is necessary and move matlotlib to the other setup-file
 # 2026-09-25 - Change indentaiton from 3 spaces to 4
+# 2026-12-07 - Keep model just for option, and extract MSL_usage, MSL_version, and BPL_version
+# 2026-12-07 - Change to time_discrete_states and introduce clean-up section at the end
 #------------------------------------------------------------------------------------------------------------------
 
 # -------------------------------------------------------------------------------------------------
@@ -95,7 +97,7 @@ else:
 simulationTime = 5.0
 
 # Dictionary of time discrete states
-timeDiscreteStates = {}
+time_discrete_states = {}
 
 # Define a minimal compoent list of the model as a starting point for describe('parts')
 component_list_minimum = ['bioreactor', 'bioreactor.culture']
@@ -145,3 +147,9 @@ ax = []
 
 # Create list of pens for the diagrams
 lines = ['-','--',':','-.']
+
+#------------------------------------------------------------------------------------------------------------------
+#  Clean-up
+#------------------------------------------------------------------------------------------------------------------
+
+del model
