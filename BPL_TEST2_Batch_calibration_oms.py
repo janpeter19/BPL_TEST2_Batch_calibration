@@ -9,6 +9,7 @@
 # 2026-10-06 - Brought back options as a list for OMS
 # 2026-11-07 - Corrected opts_std to refer to self.model
 # 2026-11-30 - Corrected opts_std to use self.simulationTime
+# 2026-12-10 - Change to time_discrete_states
 #------------------------------------------------------------------------------------------------------------------
 
 # -------------------------------------------------------------------------------------------------
@@ -72,7 +73,7 @@ else:
 simulationTime = 6.0
 
 # Dictionary of time discrete states
-timeDiscreteStates = {}
+time_discrete_states = {}
 
 # Define a minimal compoent list of the model as a starting point for describe('parts')
 component_list_minimum = ['bioreactor', 'bioreactor.culture']

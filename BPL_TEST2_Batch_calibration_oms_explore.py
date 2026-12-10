@@ -10,6 +10,7 @@
 # 2026-10-19 - Added clean-up section at the end
 # 2026-11-20 - Added describe_general to describe although not complete
 # 2026-11-25 - Now component_list_minimum is handled as a parameter the class of FMU_explore
+# 2026-12-10 - Change to time_discrete_states
 # ------------------------------------------------------------------------------------------------------------------
 
 # ------------------------------------------------------------------------------------------------------------------
@@ -236,6 +237,6 @@ FMU_explore_info()
 del parValue, parLocation, parCheck
 del fmu_model, fmu_process_diagram, component_list_minimum
 del MSL_usage, MSL_version, BPL_version
-del simulationTime, timeDiscreteStates
+del simulationTime, time_discrete_states
 del flag_type, flag_vendor
 del lines
